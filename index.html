@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- SEO Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sudhir's Personal Portfolio Website">
+    <meta name="keywords" content="Portfolio, HTML5, CSS3, Web Developer, Student">
+    <meta name="author" content="Sudhir">
+    <meta name="robots" content="index, follow">
+
+    <title>Sudhir | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+    <!-- Header -->
+    <header>
+
+        <h1>Sudhir</h1>
+        <button onclick="document.body.classList.toggle('dark')">
+        🌙 Dark Mode
+    </button>
+
+        <!-- Navigation -->
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Hero Section -->
+        <section aria-labelledby="hero-heading">
+
+            <h2 id="hero-heading">Welcome to My Portfolio</h2>
+
+            <p>
+                Hello! I'm Sudhir, a Computer Science student and aspiring Web Developer.
+            </p>
+
+        </section>
+
+        <!-- About Section -->
+        <section aria-labelledby="about-heading">
+
+            <h2 id="about-heading">About Me</h2>
+
+            <article>
+
+                <p>
+                    I love creating modern, responsive and accessible websites using HTML5, CSS3 and JavaScript.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- Skills -->
+        <section aria-labelledby="skills-heading">
+
+            <h2 id="skills-heading">Skills</h2>
+
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>C Programming</li>
+                <li>Python</li>
+            </ul>
+
+        </section>
+
+        <!-- Projects -->
+        <section aria-labelledby="projects-heading">
+
+            <h2 id="projects-heading">Projects</h2>
+
+            <article>
+
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    Personal portfolio created using semantic HTML5 and CSS.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Student Management System</h3>
+
+                <p>
+                    College project developed using C Programming.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- Contact -->
+        <section aria-labelledby="contact-heading">
+
+            <h2 id="contact-heading">Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    aria-required="true">
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    aria-required="true">
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                    aria-required="true"></textarea>
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Sidebar -->
+    <aside>
+
+        <h2>Quick Links</h2>
+
+        <ul>
+            <li><a href="#">GitHub</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Resume</a></li>
+        </ul>
+
+    </aside>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 Sudhir. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
